@@ -1,7 +1,20 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "enabled_providers": ["opencode"],
   "permissions": [{ "action": "question", "resource": "*", "effect": "deny" }],
+  "policies": [
+    { "action": "provider.use", "resource": "*", "effect": "deny" },
+    { "action": "provider.use", "resource": "opencode", "effect": "allow" },
+    { "action": "provider.use", "resource": "amazon-bedrock", "effect": "allow" }
+  ],
+  "providers": {
+    "amazon-bedrock": {
+      "settings": {
+        "auth": "sigv4",
+        "profile": "admin",
+        "region": "us-east-2"
+      }
+    }
+  },
   "agents": {
     "build": {
       "permissions": [{ "action": "question", "resource": "*", "effect": "deny" }]
