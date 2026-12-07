@@ -30,3 +30,10 @@ fi
 
 export PATH="$HOME/bin:$PATH"
 export PATH="$PATH:$HOME/.local/bin"
+
+# bun completions
+[ -s "/Users/johndevries/.bun/_bun" ] && source "/Users/johndevries/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
