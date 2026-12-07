@@ -55,6 +55,11 @@ ln -s $PWD/opencode.json $HOME/.config/opencode/opencode.json
 ln -s $PWD/cli.json $HOME/.config/opencode/cli.json
 
 
+# aws cli
+mkdir -p $HOME/.aws
+ln -s $PWD/aws-config $HOME/.aws/config
+
+
 # mutt
 install_warning mutt
 
