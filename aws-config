@@ -2,18 +2,13 @@
 region = us-east-2
 output = text
 
-# ---------------------------------------------------------------------------
-# IAM Identity Center (SSO) - Organization o-5s28hekl76, primary region us-east-2
-# ---------------------------------------------------------------------------
 [sso-session identity-center]
 sso_start_url = https://d-9a674127b9.awsapps.com/start
 sso_region = us-east-2
 sso_registration_scopes = sso:account:access
 
-# jackdevries / 330034390431 (jdevries3133@gmail.com)
-[profile jackdevries]
+[profile admin]
 sso_session = identity-center
-sso_account_id = 330034390431
+sso_account_id = 993031562103
 sso_role_name = AdministratorAccess
 region = us-east-2
-output = json
