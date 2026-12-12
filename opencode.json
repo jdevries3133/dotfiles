@@ -3,7 +3,6 @@
   "permissions": [{ "action": "question", "resource": "*", "effect": "deny" }],
   "policies": [
     { "action": "provider.use", "resource": "*", "effect": "deny" },
-    { "action": "provider.use", "resource": "opencode", "effect": "allow" },
     { "action": "provider.use", "resource": "amazon-bedrock", "effect": "allow" }
   ],
   "providers": {
