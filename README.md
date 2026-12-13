@@ -1,7 +1,7 @@
 # Dotfiles
 
-Clone this repository wherever is convenient. `setup.sh` will perform
-symlinking and warn you about any additional actions you need to take.
+Clone this repository wherever is convenient, then see [SETUP.md](SETUP.md)
+for where each file belongs.
 
 See also my 
 [vim](https://github.com/jdevries3133/vim_config)
